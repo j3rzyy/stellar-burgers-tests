@@ -29,6 +29,7 @@
 
 .fieldset {
   display: flex;
+  gap: 24px;
   flex-direction: column;
   align-items: center;
   border: none;
